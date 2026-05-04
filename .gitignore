@@ -1,0 +1,11 @@
+database.txt
+bonus.txt
+/.streamlit
+/data
+/venv
+src/_pycache__/
+src/__pycache__/database.cpython-311.pyc
+src/__pycache__/tutor_logic.cpython-311.pyc
+.env
+__pycache__/
+*.pyc
